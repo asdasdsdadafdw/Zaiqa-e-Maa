@@ -113,7 +113,32 @@ export async function registerRoutes(
   app.post(api.orders.create.path, async (req, res) => {
     if (!req.isAuthenticated()) return res.status(401).send();
     const input = api.orders.create.input.parse(req.body);
-    const order = await storage.createOrder({ ...input, customerId: req.user!.id });
+
+    // First meal discount logic
+    let finalPrice = input.totalPrice;
+    let discountApplied = false;
+
+    // Check if user is eligible for discount
+    // We need to fetch the user first to check the flag
+    const user = await storage.getUser(req.user!.id);
+    if (user && !user.hasUsedFirstMealDiscount) {
+      // Apply discount of up to 300 PKR
+      const discount = Math.min(finalPrice, 300);
+      finalPrice -= discount;
+      discountApplied = true;
+    }
+
+    const order = await storage.createOrder({ 
+      ...input, 
+      customerId: req.user!.id,
+      totalPrice: finalPrice 
+    });
+
+    if (discountApplied) {
+      // Mark discount as used
+      await storage.updateUser(req.user!.id, { hasUsedFirstMealDiscount: true });
+    }
+
     res.status(201).json(order);
   });
 

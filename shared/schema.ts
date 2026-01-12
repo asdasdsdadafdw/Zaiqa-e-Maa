@@ -23,6 +23,9 @@ export const users = pgTable("users", {
   bio: text("bio"), // For mothers
   cnic: text("cnic"), // For verification
   
+  // Discount tracking
+  hasUsedFirstMealDiscount: boolean("has_used_first_meal_discount").default(false),
+
   createdAt: timestamp("created_at").defaultNow(),
   updatedAt: timestamp("updated_at").defaultNow(),
 });

@@ -44,8 +44,8 @@ export function Navbar() {
               <span className="font-display text-xl font-bold text-foreground">
                 Zaika-e-Maa
               </span>
-              <span className="hidden text-[10px] font-medium tracking-wider text-muted-foreground sm:block">
-                HOMEMADE WITH LOVE
+              <span className="text-[12px] font-medium tracking-wide text-primary sm:block italic">
+                Zaiqa jo dil ko choo le
               </span>
             </div>
           </Link>
