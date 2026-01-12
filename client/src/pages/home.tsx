@@ -4,7 +4,7 @@ import { Navbar } from "@/components/layout/navbar";
 import { ShinyButton } from "@/components/ui/shiny-button";
 import { MealCard } from "@/components/meal-card";
 import { Link } from "wouter";
-import { ArrowRight, UtensilsCrossed, Heart, ShieldCheck } from "lucide-react";
+import { ArrowRight, UtensilsCrossed, Heart, ShieldCheck, ChefHat } from "lucide-react";
 
 export default function Home() {
   const { data: meals, isLoading } = useMeals();
