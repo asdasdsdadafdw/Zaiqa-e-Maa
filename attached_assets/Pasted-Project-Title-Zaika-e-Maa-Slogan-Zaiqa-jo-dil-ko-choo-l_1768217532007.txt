@@ -1,0 +1,338 @@
+Project Title: Zaika-e-Maa
+Slogan:
+
+“Zaiqa jo dil ko choo le”
+
+Project Overview
+
+Build a full-stack MERN e-commerce application called Zaika-e-Maa for a local Pakistani community. The platform connects mothers who cook food at home directly with customers who want home-cooked meals. The platform acts only as a facilitator (Uber-style model) — mothers are not employees of the platform.
+
+The application should be designed to work on a small local scale initially, but with architecture that allows future expansion.
+
+The UI must be simple, clean, and easy to use, suitable for Pakistani local areas (simple English labels, large buttons, minimal steps).
+
+Core Roles
+1. Customer
+
+Browse available meals in their local area
+
+Order meals (one-time or via subscription)
+
+Choose roti add-ons
+
+Select delivery method
+
+Pay using multiple payment options
+
+Leave ratings and reviews
+
+Skip or pause subscription meals (with rules)
+
+2. Mother (Home Cook)
+
+Register and get verified by admin
+
+Add meals (optional food images)
+
+Can add any number of meals per day (0, 1, 2, 3, or more — fully flexible)
+
+Meals can be same or different
+
+Enable or disable roti option
+
+Define prices, availability, and subscription rules
+
+Choose delivery options
+
+View orders and subscription counts
+
+3. Admin
+
+Verify mothers (not hiring them)
+
+Moderate content and reviews
+
+Manage disputes
+
+Manage platform settings
+
+View analytics
+
+Meal & Food Logic
+
+Meals are normal Pakistani desi household dishes
+Examples:
+
+Daal
+
+Sabzi
+
+Aloo Qeema
+
+Chicken Qeema
+
+Pulao / Biryani
+
+Mothers cook what they normally cook at home
+
+Each meal has:
+
+Name
+
+Description
+
+Price per portion
+
+Quantity limit
+
+Optional image upload
+
+Meal time (optional label like lunch/dinner)
+
+Food Images
+
+Optional
+
+If not uploaded, show a default placeholder
+
+Roti Add-On Logic
+
+Mother can enable roti option per meal
+
+If enabled:
+
+Price per roti
+
+Max rotis per order
+
+Customer selects number of rotis
+
+Roti cost is added automatically to the bill
+
+Subscription System (Very Important)
+
+Subscriptions are flexible and mother-defined.
+
+Subscription Types
+
+A mother can offer:
+
+1. Fixed Menu Subscription
+
+Exact dishes with exact dates
+Example:
+
+Monday: Daal
+
+Tuesday: Sabzi
+
+Wednesday: Chicken Qeema
+
+Fixed total price
+
+2. General Menu Subscription
+
+Weekly structure without exact dates
+Example:
+
+2x Sabzi
+
+2x Pulao
+
+1x Chicken Qeema
+
+2x Daal
+
+Fixed or flexible price
+
+Pricing Rules
+
+Mother can:
+
+Fix total subscription price
+
+OR declare a price range
+
+Customers must clearly see pricing before subscribing
+
+Mothers cannot exceed declared prices
+
+Skip / Cancellation Rules
+
+To avoid mother loss:
+
+Skipping meals has:
+
+A cut-off time
+
+Partial deduction (not full refund)
+
+No last-minute skipping allowed
+
+This ensures:
+
+“aisay na ho ke mother 10 bando ke lye khaana bana le aur 5 beech main cancel ho jaen”
+
+Orders & Billing
+
+Each order clearly shows:
+
+Meal price
+
+Roti price
+
+Delivery charges
+
+Platform fee (if any)
+
+Final total
+
+No hidden charges.
+
+Delivery Options
+
+Delivery is flexible and selectable:
+
+Mother’s own rider (e.g., son)
+
+Bykea
+
+InDrive
+
+Foodpanda
+
+Manual / self-pickup (optional)
+
+Delivery charges:
+
+Can be fixed
+
+Or distance-based
+
+Must be shown before checkout
+
+Payment Methods
+
+Support multiple payment options:
+
+EasyPaisa
+
+JazzCash
+
+Bank transfer
+
+Cash on Delivery (COD)
+
+Payment method selection at checkout.
+
+Reviews & Ratings
+
+Customers can:
+
+Rate meals
+
+Leave written reviews
+
+Reviews are tied to:
+
+Specific mother
+
+Specific meal
+
+Admin moderation available
+
+Verification & Trust
+
+Mothers must be verified before selling:
+
+Phone number
+
+Address
+
+CNIC (optional / masked)
+
+Hygiene agreement
+
+Verification does not imply employment.
+
+UI / UX Guidelines
+
+Simple English text
+
+Large buttons
+
+Minimal steps
+
+Easy navigation
+
+Clear prices
+
+Mobile-first design
+
+Suitable for less tech-savvy users
+
+Technical Expectations
+
+MERN stack:
+
+React (frontend)
+
+Node.js + Express (backend)
+
+MongoDB (database)
+
+Role-based authentication (Customer, Mother, Admin)
+
+Clean folder structure
+
+Reusable components
+
+Environment variables support
+
+Branding
+
+Create a clean, warm logo suitable for a food platform
+
+Use the name Zaika-e-Maa
+
+Include slogan:
+“Zaiqa jo dil ko choo le”
+
+Documentation Requirements
+
+Along with the code, also provide:
+
+Detailed project documentation
+
+Architecture overview
+
+Feature explanation
+
+Database schema explanation
+
+API overview
+
+Localhost setup guide
+
+How to run frontend
+
+How to run backend
+
+Environment variables
+
+Sample .env values
+
+Deployment guide
+
+How to deploy outside Replit
+
+Frontend deployment
+
+Backend deployment
+
+Database setup
+
+Final Instruction
+
+Build this as a production-ready foundation, not a demo.
+Focus on clarity, logic, scalability, and simplicity.
